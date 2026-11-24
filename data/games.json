@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-24T03:52:29.167Z",
-  "count": 55,
+  "updatedAt": "2026-11-24T07:56:42.601Z",
+  "count": 57,
   "missingBggIds": [],
   "games": [
     {
@@ -3180,6 +3180,105 @@
       ],
       "playCount": 1,
       "lastPlayed": "2026/05/31"
+    },
+    {
+      "bggid": "460953",
+      "link": "",
+      "rulebook": "",
+      "name": "1/1024",
+      "player": "5~10人",
+      "age": "16+",
+      "time": "20~30分",
+      "publisher": "(Self-Published)",
+      "categories": [
+        "派對遊戲"
+      ],
+      "image": "https://cf.geekdo-images.com/IQvL3mDX0-w2kAzzLyMUBw__original/img/q8yP49UgQppb3cFtUcLtnrspWt0=/0x0/filters:format(png)/pic9300419.png",
+      "description": "",
+      "note": "",
+      "bggRating": 7.3,
+      "bggWeight": 1,
+      "expansions": [],
+      "playerRange": [
+        5,
+        10
+      ],
+      "timeRange": [
+        20,
+        30
+      ],
+      "playCount": 0,
+      "lastPlayed": null
+    },
+    {
+      "bggid": "415524",
+      "link": "",
+      "rulebook": "",
+      "name": "Super Boss Monster 超級魔王地下城",
+      "player": "1~4人",
+      "age": "13+",
+      "time": "30分",
+      "publisher": "Brotherwise Games",
+      "categories": [
+        "卡牌遊戲"
+      ],
+      "image": "https://cf.geekdo-images.com/y56BJ_mADO2ORYwLaP8ktA__original/img/dNYI12mZcJJ04yWUcUyOygwMj-g=/0x0/filters:format(png)/pic8058626.png",
+      "description": "",
+      "note": "",
+      "bggRating": 7.3,
+      "bggWeight": 2.4,
+      "expansions": [
+        {
+          "id": "202831",
+          "name": "Boss Monster: Crash Landing",
+          "owned": false
+        },
+        {
+          "id": "225319",
+          "name": "Boss Monster: Implements of Destruction",
+          "owned": false
+        },
+        {
+          "id": "133772",
+          "name": "Boss Monster: Tools of Hero-Kind",
+          "owned": false
+        },
+        {
+          "id": "310974",
+          "name": "Boss Monster: Vault of Villains",
+          "owned": false
+        },
+        {
+          "id": "444193",
+          "name": "Super Boss Monster 2: Tower Golems Promo Card",
+          "owned": false
+        },
+        {
+          "id": "454604",
+          "name": "Super Boss Monster: Combo Pack",
+          "owned": false
+        },
+        {
+          "id": "418617",
+          "name": "Super Boss Monster: Kickstarter Pack",
+          "owned": false
+        },
+        {
+          "id": "454602",
+          "name": "Super Boss Monster: The Dice Age Pack",
+          "owned": false
+        }
+      ],
+      "playerRange": [
+        1,
+        4
+      ],
+      "timeRange": [
+        30,
+        30
+      ],
+      "playCount": 0,
+      "lastPlayed": null
     }
   ]
 }

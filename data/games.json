@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-24T07:56:42.601Z",
+  "updatedAt": "2026-12-01T08:22:10.969Z",
   "count": 57,
   "missingBggIds": [],
   "games": [
@@ -1471,6 +1471,11 @@
         {
           "id": "118617",
           "name": "Carcassonne: The Gold Mines",
+          "owned": false
+        },
+        {
+          "id": "484471",
+          "name": "Carcassonne: The Hansa",
           "owned": false
         },
         {
@@ -3186,9 +3191,9 @@
       "link": "",
       "rulebook": "",
       "name": "1/1024",
-      "player": "5~10人",
+      "player": "5~10",
       "age": "16+",
-      "time": "20~30分",
+      "time": "30",
       "publisher": "(Self-Published)",
       "categories": [
         "派對遊戲"
@@ -3204,7 +3209,7 @@
         10
       ],
       "timeRange": [
-        20,
+        30,
         30
       ],
       "playCount": 0,
@@ -3215,12 +3220,12 @@
       "link": "",
       "rulebook": "",
       "name": "Super Boss Monster 超級魔王地下城",
-      "player": "1~4人",
+      "player": "1~4",
       "age": "13+",
-      "time": "30分",
+      "time": "30",
       "publisher": "Brotherwise Games",
       "categories": [
-        "卡牌遊戲"
+        "策略遊戲"
       ],
       "image": "https://cf.geekdo-images.com/y56BJ_mADO2ORYwLaP8ktA__original/img/dNYI12mZcJJ04yWUcUyOygwMj-g=/0x0/filters:format(png)/pic8058626.png",
       "description": "",

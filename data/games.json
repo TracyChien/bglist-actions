@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T08:22:10.969Z",
+  "updatedAt": "2026-12-08T05:59:23.213Z",
   "count": 57,
   "missingBggIds": [],
   "games": [
@@ -2710,7 +2710,7 @@
       "image": "https://cf.geekdo-images.com/x9ReeH79kyuLLMu_weSezQ__original/img/cbHhdVrO2YqeTQ8ezLEgBq1ExjQ=/0x0/filters:format(png)/pic8746816.png",
       "description": "",
       "note": "",
-      "bggRating": 7,
+      "bggRating": 6.9,
       "bggWeight": 1.5,
       "expansions": [],
       "playerRange": [
@@ -3173,7 +3173,7 @@
       "description": "",
       "note": "",
       "bggRating": 6.2,
-      "bggWeight": 1.7,
+      "bggWeight": 1.6,
       "expansions": [],
       "playerRange": [
         2,

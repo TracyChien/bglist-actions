@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T13:43:52.785Z",
+  "updatedAt": "2026-12-22T00:07:08.659Z",
   "count": 57,
   "missingBggIds": [],
   "games": [
@@ -2353,6 +2353,11 @@
           "owned": false
         },
         {
+          "id": "485703",
+          "name": "Coffee Rush: Country Promo – Canada",
+          "owned": false
+        },
+        {
           "id": "456866",
           "name": "Coffee Rush: Country Promo – Italia",
           "owned": false
@@ -2637,7 +2642,7 @@
       "description": "",
       "note": "",
       "bggRating": 7.5,
-      "bggWeight": 2,
+      "bggWeight": 1.9,
       "expansions": [
         {
           "id": "425029",
